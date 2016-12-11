@@ -1,0 +1,4 @@
+# gochas for machine learning
+- Most of ML are essentially finding the correct model to optimize.
+- Rule of thumb: It needs >30 samples to change labels, to verify whether a change to the algorithm improved accuracy. Otherwise it could be noise.
+- If sample set is small, the rate of accuracy needs to change a lot to prove the algorithm improved. So, we need _large_ dataset. But it is slow to train large dataset. Therefore, we need _SGD_ (stochastic gradient descent). It randomly choose a small sample to optimize towards gradient, each time walk a very small step. Finally it will end up with global optimal result.
