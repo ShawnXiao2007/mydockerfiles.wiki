@@ -8,3 +8,18 @@
 - There are many parameters to tune when doing SGD, e.g. initial learning rate, learning rate decay, momentum (How?), batch size, weight initialization.
 - When things don't work, try lower learning rate first.
 - _AdaGrad_ is a modified SGD, implicitly does initial learning rate, learning rate decay, and momentum. _Easier_ but not as good as fine tuned SGD.
+
+# TensorFlow resources
++ Official tutorial: [official_guide][2]
++ Here is an example to use tensorflow: [tf_example_simple][1]
++ Tensorflow concepts
+    - Variables: model parameters are variables, which are modified slightly at every step of SGD.
+    - Placeholders: inputs are can be fed into placeholders, at each step.
+    - _Model_ is a tensor, which describes how the output is calculated
+    - _Loss_ is a tensor, which describes how to compute loss
+    - Optimizer: An optimizer defines a set of operations to optimize the parameters, e.g. minimize loss at each step.
+    - Here is official description of concepts, like tensor, variables, feeds, etc. [concepts][3]
+
+[1]: https://github.com/aymericdamien/TensorFlow-Examples/blob/master/examples/3_NeuralNetworks/multilayer_perceptron.py "tf_example_simple"
+[2]: https://www.tensorflow.org/versions/r0.12/get_started/index.html "official_guide"
+[3]: https://www.tensorflow.org/versions/r0.10/get_started/basic_usage.html "concepts"
