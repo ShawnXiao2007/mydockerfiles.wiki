@@ -20,6 +20,12 @@
     - Optimizer: An optimizer defines a set of operations to optimize the parameters, e.g. minimize loss at each step.
     - Here is official description of concepts, like tensor, variables, feeds, etc. [concepts][3]
 
+# How to prevent overfitting
++ Early termination
++ Regularization: add a L2 regularization of the weight matrix to the loss function, to penalize large weights.
++ Dropouts: in a layer of deep model, randomly destroy half of the activations to 0 and double the remaining activations. This forces it to train a redundant model, which does not rely on any specific activation. An activation correspond to an input / a sample??
+
+
 [1]: https://github.com/aymericdamien/TensorFlow-Examples/blob/master/examples/3_NeuralNetworks/multilayer_perceptron.py "tf_example_simple"
 [2]: https://www.tensorflow.org/versions/r0.12/get_started/index.html "official_guide"
 [3]: https://www.tensorflow.org/versions/r0.10/get_started/basic_usage.html "concepts"
