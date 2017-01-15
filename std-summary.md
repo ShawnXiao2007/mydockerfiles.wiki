@@ -5,3 +5,11 @@
   - `auto& r=v.back()`. If r is changed,  v is also changed.
 - `void push_back(int n)` and `void pop_back()`.
 - `const vector<int> v`. `v` can't be changed and its elements can't be changed as either.
+
+## priority_queue
+- Defined in header <queue>. Constant time get smallest/largest. Log(n) insertion/extraction.
+- `void push(int n)` and `void pop()` and `const_reference top()`
+
+## `explicit`
+- A good explanation in [stackoverflow](http://stackoverflow.com/questions/121162/what-does-the-explicit-keyword-in-c-mean)
+- It is to prevent implicit conversion at compile time.
