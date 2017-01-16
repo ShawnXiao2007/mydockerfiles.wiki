@@ -10,3 +10,10 @@ Clustering columns keep the data ordered by one or more columns. Not sure why ca
 ### relational joins.
 Cassandra does not support joins. Instead, it cleverly uses denormalization to do what would require joins in relational world. For non-demormalized data tables, it support client side joins.
 
+### start cqlsh
+```
+docker run --name some-cassandra -v D:\dockerDataFiles\cassandra:/var/lib/cassandra -d cassandra:latest
+docker run -it --link some-cassandra:cassandra --rm cassandra cqlsh cassandra
+```
+More instructions: [cassandra docker](https://hub.docker.com/_/cassandra/)
+
