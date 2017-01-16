@@ -23,5 +23,8 @@ More instructions: [cassandra docker](https://hub.docker.com/_/cassandra/)
 ### timeuuid
 `timeuuid` allows users to get the date time when the id is created. Use `DATEOF(timeuuid id)` or `UNIXTIMESTAMPOF(timeuuid id)`.
 
-
-
+### static columns
+- With partition key and clustering column, it is easy to model one-to-many relationships.
+- In cassandra, it is hard to query two tables. So, how can we model one-to-one-and-many relationships? The answer is static columns. static columns are like static members in classes. For the same partition key, the static fields have the same value, while the non static fields can have different values for different clustering key. It is illegal to have static columns when there is no clustering columns.
+- When adding rows to a table with static columns, only at the first time, we need to specify the static columns.
+- When selecting STATIC columns, use `DISTINCT` to remove duplicates.
