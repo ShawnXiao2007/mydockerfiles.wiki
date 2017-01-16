@@ -1,8 +1,11 @@
 ### what is denormalization
 *Normalization* is storing data in relational tables. It is slow for joining. *Denormalization* is to store redundant data to make it easy to read.
 
-### clustering columns
-Clustering columns keep the data ordered by one or more columns. Not sure why call it "clustering".
+### clustering columns VS partition key.
+- Clustering columns keep the data ordered by one or more columns. Not sure why call it "clustering".
+- Every cassandra table must have a partition key, while clustering column is optional.
+- Rows with the same partition key are stored together on disk. Usually, you should only query one partition key at a time. Querying across partition keys is expensive.
+- The partition key can be multiple columns. The syntax is: `PRIMARY KEY((p_k_col1, p_k_col2), clustering_col)`
 
 ### descretely writable collections
 *collections* are structured data fields. It allows efficient modification, without the need to deserialize and serialize the field. Typical descretely writable collections include set, list, etc.
@@ -16,4 +19,9 @@ docker run --name some-cassandra -v D:\dockerDataFiles\cassandra:/var/lib/cassan
 docker run -it --link some-cassandra:cassandra --rm cassandra cqlsh cassandra
 ```
 More instructions: [cassandra docker](https://hub.docker.com/_/cassandra/)
+
+### timeuuid
+`timeuuid` allows users to get the date time when the id is created. Use `DATEOF(timeuuid id)` or `UNIXTIMESTAMPOF(timeuuid id)`.
+
+
 
