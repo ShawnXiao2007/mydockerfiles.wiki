@@ -6,6 +6,9 @@
 - Every cassandra table must have a partition key, while clustering column is optional.
 - Rows with the same partition key are stored together on disk. Usually, you should only query one partition key at a time. Querying across partition keys is expensive.
 - The partition key can be multiple columns. The syntax is: `PRIMARY KEY((p_k_col1, p_k_col2), clustering_col)`
+- It is illegal to use clustering column but partition key after where clause. It is doable through Use "ALLOW FILTERING", but the performance is bad coz Cassandra needs to iterate through every row.
+- It is also illegal to restrict with part of partition key.
+- We need to design the table schema based on the need of our queries. This is called *Query Driven Schema Design*.
 
 ### descretely writable collections
 *collections* are structured data fields. It allows efficient modification, without the need to deserialize and serialize the field. Typical descretely writable collections include set, list, etc.
