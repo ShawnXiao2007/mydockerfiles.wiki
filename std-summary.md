@@ -17,3 +17,6 @@
 # Misc
 # `include<cctype>`
 - `int toupper(int)`
+
+# `include<algorithm>`
+- `int count(begin(v),end(v), 123)` returns the number of 123s. If v is a set, it will return 1. The signature is `template <class InputIterator, class T> typename iterator_traits<InputIterator>::difference_type count(InputIterator i1, InputIterator i2, const T& val)`. *What does `typename ...` mean?*
