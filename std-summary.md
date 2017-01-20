@@ -20,3 +20,7 @@
 
 # `include<algorithm>`
 - `int count(begin(v),end(v), 123)` returns the number of 123s. If v is a set, it will return 1. The signature is `template <class InputIterator, class T> typename iterator_traits<InputIterator>::difference_type count(InputIterator i1, InputIterator i2, const T& val)`. *What does `typename ...` mean?*
+
+# bit operators
+- `<<` shift left, and pad with 0
+- `>>` shift right, and pad 0 if it is unsigned type, and extend the first bit to preserve the sign if signed. 
