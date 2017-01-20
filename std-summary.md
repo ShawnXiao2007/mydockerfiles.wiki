@@ -13,3 +13,7 @@
 ## `explicit`
 - A good explanation in [stackoverflow](http://stackoverflow.com/questions/121162/what-does-the-explicit-keyword-in-c-mean)
 - It is to prevent implicit conversion at compile time.
+
+# Misc
+# `include<cctype>`
+- `int toupper(int)`
