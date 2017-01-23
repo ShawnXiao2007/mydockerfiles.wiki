@@ -24,3 +24,6 @@
 # bit operators
 - `<<` shift left, and pad with 0
 - `>>` shift right, and pad 0 if it is unsigned type, and extend the first bit to preserve the sign if signed. 
+
+# `include<math.h>`
+- `double sqrt(T x)`.
