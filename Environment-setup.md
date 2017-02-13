@@ -7,3 +7,6 @@
   - Set the IP address, net mask, network gateway. Refer to the ipconfig output of the host machine. Look at the net mask and gateway.
   - Set the DNS server, use either 8.8.8.8 or 8.8.4.4.
 
+### How to output pdf file to browser from Python?
+- [[python return pdf to browser](http://stackoverflow.com/questions/19719118/python-return-a-pdf-to-the-browser)]
+
