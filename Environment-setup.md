@@ -10,3 +10,15 @@
 ### How to output pdf file to browser from Python?
 - [[python return pdf to browser](http://stackoverflow.com/questions/19719118/python-return-a-pdf-to-the-browser)]
 
+### How to call fastCGI process from Python
+- [Python fcgi client](http://stackoverflow.com/questions/6801673/python-fastcgi-client)
+
+### Install jupyter notebook
+- Install anaconda
+- Go to cmd, type `jupyter notebook`
+
+### vim disable auto-indent when pasteing
+- `:set paste`
+
+### hello world fcgi with C++
+- [Hello world fcgi with Cpp](http://chriswu.me/blog/writing-hello-world-in-fcgi-with-c-plus-plus/)
