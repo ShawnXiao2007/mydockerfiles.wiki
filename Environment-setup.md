@@ -22,3 +22,6 @@
 
 ### hello world fcgi with C++
 - [Hello world fcgi with Cpp](http://chriswu.me/blog/writing-hello-world-in-fcgi-with-c-plus-plus/)
+
+### clear known hosts in chrome secure shell
+- Open debugger with `Ctl+shift+i/j` and type `term_.command.removeAllKnownHosts()`
