@@ -25,3 +25,7 @@
 
 ### clear known hosts in chrome secure shell
 - Open debugger with `Ctl+shift+i/j` and type `term_.command.removeAllKnownHosts()`
+
+### useful links
+- [Makefile cheatsheet](http://ricostacruz.com/cheatsheets/makefile.html)
+- [Vim cheatsheet](https://vim.rtorr.com/)
