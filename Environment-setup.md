@@ -29,3 +29,5 @@
 ### useful links
 - [Makefile cheatsheet](http://ricostacruz.com/cheatsheets/makefile.html)
 - [Vim cheatsheet](https://vim.rtorr.com/)
+- [Vim ctags cheatsheet](https://www.cheatography.com/firemind/cheat-sheets/vim-rails-dev/)
+
