@@ -1,3 +1,9 @@
 ### [fork](https://en.wikipedia.org/wiki/Fork_(system_call))
 - `fork` returns the child pid in parent process, 0 in child process.
 
+### [execve](http://stackoverflow.com/questions/3179636/execve-and-sharing-file-descriptors)
+- The fd(s) created in the current process are inherited in the child process
+
+### [int accept(listen_fd, out client_addr, ...)]
+- Accept a client request, create a new fd. 
+- The listening fd keeps listening.
