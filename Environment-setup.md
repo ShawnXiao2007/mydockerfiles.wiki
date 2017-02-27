@@ -22,6 +22,7 @@
 
 ### hello world fcgi with C++
 - [Hello world fcgi with Cpp](http://chriswu.me/blog/writing-hello-world-in-fcgi-with-c-plus-plus/)
+- [fcgi specs](http://www.mit.edu/~yandros/doc/specs/fcgi-spec.html)
 
 ### clear known hosts in chrome secure shell
 - Open debugger with `Ctl+shift+i/j` and type `term_.command.removeAllKnownHosts()`
@@ -30,4 +31,5 @@
 - [Makefile cheatsheet](http://ricostacruz.com/cheatsheets/makefile.html)
 - [Vim cheatsheet](https://vim.rtorr.com/)
 - [Vim ctags cheatsheet](https://www.cheatography.com/firemind/cheat-sheets/vim-rails-dev/)
+- [Cloud IaaS 2016](https://www.spec.org/order.html)
 
