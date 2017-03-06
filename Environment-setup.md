@@ -35,4 +35,5 @@
 
 ### PoL-DFA tips
 - `sudo make reco`
-- `export CXXFLAGS=-std=c++0x`
+- `export CXXFLAGS=-std=c++0x` and then make the PoL-DFA
+- 
