@@ -33,3 +33,6 @@
 - [Vim ctags cheatsheet](https://www.cheatography.com/firemind/cheat-sheets/vim-rails-dev/)
 - [Cloud IaaS 2016](https://www.spec.org/order.html)
 
+### PoL-DFA tips
+- `sudo make reco`
+- `export CXXFLAGS=-std=c++0x`
