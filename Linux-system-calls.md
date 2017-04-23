@@ -8,3 +8,6 @@
 - int accept(listen_fd, out client_addr, ...)
   - Accept a client request, create a new fd. 
   - The listening fd keeps listening.
+
+### [dup2](http://man7.org/linux/man-pages/man2/dup.2.html)
+- `int dup2(int oldfd, int newfd);` returns `newfd`
