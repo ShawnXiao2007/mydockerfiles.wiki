@@ -11,3 +11,6 @@
 
 ### [dup2](http://man7.org/linux/man-pages/man2/dup.2.html)
 - `int dup2(int oldfd, int newfd);` returns `newfd`
+
+### [pipe](http://man7.org/linux/man-pages/man2/pipe.2.html)
+- `int pipe(int pipefd[2]);`
