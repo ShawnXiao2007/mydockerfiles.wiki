@@ -20,6 +20,12 @@
 ### vim disable auto-indent when pasteing
 - `:set paste`
 
+### tmux page up
+- Press `ctl+b` then `[`. Then page up/down will work normally.
+
+### git
+- checkout a commit, the HEAD is detached. Made local changes, how to create a branch with the changes? `git checkout -b new_branch_name`. The changes will be kept and new branch is created.
+
 ### hello world fcgi with C++
 - [Hello world fcgi with Cpp](http://chriswu.me/blog/writing-hello-world-in-fcgi-with-c-plus-plus/)
 - [fcgi specs](http://www.mit.edu/~yandros/doc/specs/fcgi-spec.html)
