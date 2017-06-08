@@ -4,3 +4,12 @@
 - Learn from other people, how they work.
 - Take good notes.
 - Review the notes.
+- Join technical discussion groups
+
+### Communication
+What is *clear communication*? This is all about *expectation management* and *constructive work discussion*.
+- Your work is *NOT JUST* coding and shipping, but also *TALKING*, e.g. work progress, work planning, adding to discussions.
+
+### Attitude
+- Be wolf, not sheep. Don't be moderate -- be accurate.
+
