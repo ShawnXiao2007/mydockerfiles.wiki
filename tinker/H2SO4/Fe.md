@@ -5,6 +5,7 @@
 - Take good notes.
 - Review the notes.
 - Join technical discussion groups
+- From Satish: "always look at my manager's commitment and his manager's commitment."
 
 ### Communication
 What is *clear communication*? This is all about *expectation management* and *constructive work discussion*.
