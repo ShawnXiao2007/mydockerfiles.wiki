@@ -6,6 +6,9 @@
 - Review the notes.
 - Join technical discussion groups
 - From Satish: "always look at my manager's commitment and his manager's commitment."
+- Write clean code. How? 
+  - Deliberatively Practice mindful coding
+  - Deliberatively practice clear thinking, about algorithm, data structure, etc.
 
 ### Communication
 What is *clear communication*? This is all about *expectation management* and *constructive work discussion*.
@@ -14,3 +17,12 @@ What is *clear communication*? This is all about *expectation management* and *c
 ### Attitude
 - Be wolf, not sheep. Don't be moderate -- be accurate.
 
+### Failures and learnings
+- When adding BCQR logging, I missed logging client app name. How to avoid this in the future?
+    - Talk with people about what I am doing, reading their response
+    - Deliberately think through the whole scenario and examine any possilbe problems
+    - Don't over promise! Always say "if you see any problem please let me know" or "what I did is blahblah, is this fine? any suggestions?"
+
+### TODO 
+- Learn about "expectation management"
+- Learn about "how to contribute to design discussions" and "how to engage others into my designs"
