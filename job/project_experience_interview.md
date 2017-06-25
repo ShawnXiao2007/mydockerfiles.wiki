@@ -33,7 +33,15 @@
     - The challenge of this approach is to 1) model the data structures, i.e. var, ptr, obj, 2) model the instructions, 3) multi-process and engineering difficulty. There is no such work before, and I am relatively new to this field. 
     - How did I solve the challenges? 1) I discussed a lot with my peer and my advisor, 2) I read a lot of source code to understand the program patterns, 3) continuous improvements based on new patterns
   - BCQR
+    - This project is to reduce support cost of office 365 for small business. When customers have questions about the product, they come to the portal and try to create support ticket and get help. We aim to reduce the volume of tickets, through surfacing relevant help content. 2k per day * 20% * 134$ * 365 ~20M. 
+    - Challenges - how to retrieve the relevant answers? Bing/Google doesn't perform good. Users tend to type long descriptions, Bing/Google can't find articles that match with the descriptions.
+    - How we solve this? We developed an engine to experiment different search methods, and measure the percentage of sessions where users clicked our help content and did not create ticket. We call this percentage as deflection rate, meaning the rate we deflect the tickets.
+    - We tried different ML methods, and end up using query rewriting, meaning we extract keywords from users' descriptions and form a new query. Then we send the new query to Bing and get articles. This boosted the deflection rate by 7%.
   - One experience
+    - Previously, each product of Office has a in-house built support experiendce. In order to unify the experience, we built a service that each product can integrate into the product and provide a consistent experience. 
+    - The challenge is that we start from scratch and aim to ensure high quality code, e.g. extensibility and maintainability, within a very tight schedule. 
+    - Devide and conquer. We design the code in a way that new functionality can be plugged in, without change of other parts. We also use dependency injection everywhere to ensure testability.
+    - 
 - Why this company/role?
   - Personal
 - Teamwork/conflicts
