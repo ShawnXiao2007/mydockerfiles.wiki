@@ -18,12 +18,20 @@
   - 对公司对工作，还有对文化模式的热情体现在：整个人对面试的良好准备，还有就是问面试官的问题，还有整个面试的精神面貌和态度上。
 - How to let the interviewer know you are this kind of person?
   - *简介阐明答案然后把答案拐回以上的assumption里，同时有针对性的否认可能会引起歧义的理解方式。*
+- tips
+  - "其实关于project呢，一般就是这几个点：这个东西用干嘛的，用什么写的，难点在哪儿（因为一般都是most challenge啊或者memorable），怎么克服（跟前一点一定配套出现），（如果是多人的项目）你的个人贡献是什么。
+    - *关于干嘛的这个点务必画图还有举例子*，这点特别重要，*当然如果不幸在电面里面被问到，那就请务必把fancy的那些收起来用它的用处来概括这个东西。这个其实跟写简历的思路很像。这是什么，这能做什么，输入是什么，输出是什么，人们用来干什么。*"
 
 ## Common questions
 - Introduce youself
   - I am Gaoyao currently working in Microsoft ... master in system security ... worked in ML application ... 
 - Most challenging project
   - PoL-DFA
+    - This is a research project. We aim to explore the possiblity of tracking data flows within programs. The question we want to answer is, whether the data from an input flows to a certain output.
+    - There is an existing technique called taint tracking which could achieve this goal. But it requires to dynamically instrument very instruction and thus is very expensive. 
+    - We aim to find a more light weight solution. We designed and implemented a system to instrument the program statically so that it'll log the execution trace when it is executed. Then we analyze the execution trace to obtain the data flows. The preliminary result shows promising performance gain, 2.7 VS 1.8, without much optimization.
+    - The challenge of this approach is to 1) model the data structures, i.e. var, ptr, obj, 2) model the instructions, 3) multi-process and engineering difficulty. There is no such work before, and I am relatively new to this field. 
+    - How did I solve the challenges? 1) I discussed a lot with my peer and my advisor, 2) I read a lot of source code to understand the program patterns, 3) continuous improvements based on new patterns
   - BCQR
   - One experience
 - Why this company/role?
