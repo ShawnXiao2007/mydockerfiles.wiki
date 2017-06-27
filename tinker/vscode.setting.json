@@ -1,0 +1,17 @@
+// Place your settings in this file to overwrite the default settings
+{
+    "window.openFilesInNewWindow": false,
+    "window.zoomLevel": -1,
+    "git.ignoreLegacyWarning": true,
+    "files.exclude": {"*~": true},
+    "window.zoomLevel": 0,
+    "editor.mouseWheelZoom": true,
+    "workbench.statusBar.visible": false,
+    "workbench.activityBar.visible": true,
+    "window.menuBarVisibility": "toggle",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "Default High Contrast",
+    "material-icon-theme.showUpdateMessage": false,
+    "git.enableSmartCommit": true,
+    "vsicons.dontShowNewVersionMessage": true
+}
