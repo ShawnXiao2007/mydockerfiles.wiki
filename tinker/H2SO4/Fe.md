@@ -26,3 +26,4 @@ What is *clear communication*? This is all about *expectation management* and *c
 ### TODO 
 - Learn about "expectation management"
 - Learn about "how to contribute to design discussions" and "how to engage others into my designs"
+- Practice about "随机应变", meaning make reaction based on people's reaction.
