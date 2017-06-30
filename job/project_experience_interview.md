@@ -41,8 +41,26 @@
     - Previously, each product of Office has a in-house built support experiendce. In order to unify the experience, we built a service that each product can integrate into the product and provide a consistent experience. 
     - The challenge is that we start from scratch and aim to ensure high quality code, e.g. extensibility and maintainability, within a very tight schedule. 
     - Devide and conquer. We design the code in a way that new functionality can be plugged in, without change of other parts. We also use dependency injection everywhere to ensure testability.
-    - 
+  - Summary
+
+Project | What | Challenges | How | Result
+--- | --- | --- | --- | ---
+PoL-DFA | Explore the possibility to analyzer data flows within a program | Model various data structures and instructions | 1) Read through open source `c` programs and 2) discuss with advisors/peers | Shows promising performance improvements and good accuracy
+BCQR | Reduce support ticket volume and thus reduce cost | Measure effectiveness and retrieve relevant content | 1) data driven and 2) ML query rewriting | Reduced 21% ticket volume
+One experience | Build a service to provide consistent support experience for all products of Office | Extensability and telemetry with tight schedule | DI and unit test | Testability and Open to extension and close to change
 - Why this company/role?
-  - Personal
+  - I like the product of apple, very easy to use and secure. I think it is a good opportunity if I can join Apple and solve the security problems that could affect billions of people.
 - Teamwork/conflicts
+  - 大家的想法都是为了把事情做完做好，所以从这个角度上来说没有矛盾是不可调节的
+  - 无关第一条的事情都可以回避，私人恩怨放一边
+  - 不轻易质疑别人，除非你有足够strong的support，你不能说跟你想的不一样的就是错的，需要一些相对客观的依据
+  - 多跟别人交流，接上一条，如果大家都觉得你想法没问题，那么你该指出 
+  - 作为一个team goal为primary concern的，任何有助于这个的事情都能做，任何无关于这个的都可以放一边
 - Question for the interviewer?
+  - 如何上手（on boarding process)
+    - It might be too early, but I'd like to ask if I get the opportunity to join your team, what should I do to ramp up for the new position? What kind of technique or skills I should pick up before I start?
+  - dailylife
+  - 日常上班干什么
+    - How much percent for coding/design/communication/etc?
+  - the thing u like best about this company 
+  - next step
